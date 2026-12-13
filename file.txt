@@ -1,0 +1,7 @@
+for the webiste in the landing page, at the footer include the terms and conditions text as well as a privacy policy text
+
+these should be normal texts with no links or stylisation 
+
+these do not point to anywhere, so keep their links empty
+
+changes should be made in @landing.html
